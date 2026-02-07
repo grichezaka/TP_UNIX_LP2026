@@ -243,10 +243,7 @@ Cette commande affiche la liste détaillée des fichiers à l’écran et écrit
 
 ls -l | tee liste | wc -l
 
-Cette commande :
-affiche la liste détaillée des fichiers,
-enregistre cette liste dans le fichier liste,
-puis compte le nombre de lignes affichées grâce à wc -l.
+Cette commande : affiche la lise détaillée des fichiers , enrefistre cette liste dans le fichier liste, compte le nombre de lignes affichées grâce à wc -l 
 
 5
 
