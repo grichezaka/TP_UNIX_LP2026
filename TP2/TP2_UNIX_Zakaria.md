@@ -241,9 +241,10 @@ ls -l | tee liste
 
 Cette commande affiche la liste détaillée des fichiers à l’écran et écrit le même résultat dans le fichier liste
 
-ls -l | tee liste | wc -l
 
-Cette commande : affiche la lise détaillée des fichiers , enrefistre cette liste dans le fichier liste, compte le nombre de lignes affichées grâce à wc -l 
+cette commande : ls -l | tee liste | wc -l
+
+affiche la lise détaillée des fichiers , enrefistre cette liste dans le fichier liste, compte le nombre de lignes affichées grâce à wc -l 
 
 5
 
